@@ -1,0 +1,106 @@
+/* made in rakhatali */
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#101b20;color:#f4e7ca;font:18px/1.6 Georgia,serif}
+header{padding:18px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b88d4b}
+a{color:#f4d69a}
+button,.btn{font:inherit;background:#e5bc75;color:#211b13;border:0;border-radius:5px;padding:12px 22px;cursor:pointer;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:3px solid white}
+ .hero{min-height:85vh;position:relative;overflow:hidden;display:grid;align-content:center;padding:7%;background:linear-gradient(90deg,#101b20ed,#101b2033),url('assets/mammoth.webp') center/cover}
+.hero h1{font-size:clamp(48px,9vw,110px);line-height:1;margin:12px 0;max-width:700px}
+.hero p{max-width:490px}
+.hero>*{z-index:2}
+.walk{position:absolute;bottom:0;left:0;width:240px;z-index:1;animation:walk 13s linear infinite;filter:drop-shadow(0 15px 8px #0009)}
+.leg{transform-box:fill-box;transform-origin:top center;animation:step .8s ease-in-out infinite alternate}
+.leg.b{animation-direction:alternate-reverse}
+@keyframes step{from{transform:rotate(-17deg)}
+to{transform:rotate(17deg)}
+}
+@keyframes walk{from{transform:translateX(-260px)}
+to{transform:translateX(105vw)}
+}
+section{padding:65px 6%;max-width:1300px;margin:auto}
+h2{font-size:clamp(32px,5vw,56px);line-height:1.1;color:#edc986}
+.poet{display:grid;grid-template-columns:minmax(180px,330px) 1fr;gap:45px;align-items:center}
+.poet img{width:100%;border:8px solid #d4b47b;box-shadow:0 15px 40px #0008}
+blockquote{margin:20px 0;padding:22px;background:#f1dfbb;color:#37291d;border-left:5px solid #ae7840}
+small{display:block;color:#cbbba2}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ex{background:#223239;border:1px solid #927549;padding:0;text-align:left;color:inherit;overflow:hidden}
+.ex img{width:100%;height:240px;object-fit:cover}
+.ex span{display:block;padding:18px}
+dialog{max-width:700px;width:92%;background:#f1dfbb;color:#302419;border:2px solid #b48a4e;border-radius:8px}
+dialog img{width:100%;max-height:50vh;object-fit:contain;background:#171e20}
+footer{text-align:center;padding:35px;border-top:1px solid #927549}
+@media(max-width:650px){.poet,.grid{grid-template-columns:1fr}
+.hero{min-height:75vh}
+.poet img{max-width:280px}
+header{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}
+.walk{left:auto;right:0}
+}
+
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.timeline article,.legacy{padding:24px;border:1px solid #927549;background:#1b2b31}
+.timeline strong{color:#edc986;font-size:27px}
+.legacy{margin-top:22px}
+summary{cursor:pointer;color:#edc986}
+@media(max-width:800px){.timeline{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:480px){.timeline{grid-template-columns:1fr}
+}
+
+.archive{display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:start;margin-bottom:35px}.archive figure{margin:0;padding:15px;background:#ead8b2;color:#36281c;transform:rotate(1deg)}.archive img{width:100%;display:block;filter:sepia(.2)}figcaption{font-size:14px;padding:10px 0}.lead{font-size:24px;color:#edc986}.books{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.books article{background:linear-gradient(100deg,#5e3827 0 8px,#f1dfbb 9px);color:#39291c;padding:28px;border-radius:3px 9px 9px 3px;box-shadow:5px 8px 0 #927549}.books span{letter-spacing:4px;color:#805b36}.books h3{font-size:26px}.sources{border-top:1px solid #927549}.bio h2,#works h2{letter-spacing:-1px}.poet blockquote{font-size:21px;line-height:1.7;border-radius:0 12px 12px 0}@media(max-width:700px){.archive,.books{grid-template-columns:1fr}.archive figure{max-width:300px;transform:none}}
+/* Әдеби мұра — made in rakhatali */
+body{background:#101e27 url('assets/paper.webp') center/cover fixed;background-blend-mode:multiply}
+main>section{position:relative;margin:36px auto;padding:clamp(24px,5vw,65px);width:92%;border:1px solid #a88a535e;background:linear-gradient(120deg,#132833f5,#17242eea);box-shadow:0 18px 55px #0005;border-radius:4px}
+main>section::before{content:'✦';position:absolute;top:-17px;left:50%;transform:translateX(-50%);color:#e5bc75;background:#152630;padding:0 14px}
+.poet blockquote,.books article,.archive figure{background-image:linear-gradient(#f4e3c4d9,#f4e3c4d9),url('assets/paper.webp');background-size:cover}
+.poet h2{margin-top:12px;text-shadow:0 3px 12px #0005}.poet img{border:6px double #d4b47b}.timeline article{background:#14252d}.hero{margin-bottom:65px}#status{min-height:1.6em}button:hover,.btn:hover{background:#f4d69a}details{padding:12px;border:1px solid #a88a535e}input[type=file]{max-width:100%}
+/* Сахна — made in rakhatali */
+main>.scene{width:100%;max-width:none;margin:0;min-height:95vh;border:0;border-radius:0;display:grid;grid-template-columns:minmax(200px, .8fr) 1.2fr;align-items:center;gap:clamp(24px,6vw,90px);padding:8% 9%;background:radial-gradient(ellipse at 24% 38%,#a77b3c38,transparent 45%),linear-gradient(110deg,#11191eeb,#0b141bf5),url('assets/paper.webp') center/cover;overflow:hidden}
+main>.scene::before{display:none}.portrait{opacity:0;transform:translateY(24px) scale(.97);transition:opacity 1.8s,transform 1.8s;text-align:center}.scene.visible .portrait{opacity:1;transform:none}.portrait img{width:100%;max-height:65vh;object-fit:contain;filter:sepia(.25);mask-image:linear-gradient(#000 83%,transparent);display:block}.name{font-size:clamp(20px,3vw,36px);color:#e5bc75}.message h2{margin:12px 0 30px}.speech{font-size:clamp(22px,3vw,38px);line-height:1.55;min-height:8em;color:#f7e9cc}.word{opacity:0;transition:opacity .35s}.word.shown{opacity:1}.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.back{padding:12px}.message details{margin-top:15px;font-size:14px}.hero{margin-bottom:0}.message #status{font-size:15px;color:#d7bd92}@media(max-width:720px){main>.scene{grid-template-columns:1fr;padding:40px 6%}.portrait img{max-height:45vh}.speech{min-height:0}.portrait{max-width:400px;margin:auto}}@media(prefers-reduced-motion:reduce){.portrait{transition:none}.word{transition:none}}
+/* Әріптердің қозғалысы — made in rakhatali */
+.letter-word{display:inline-block;white-space:nowrap}
+.letter{display:inline-block;opacity:0;position:relative}
+.letter.shown{opacity:1}
+.letter.shown.fly{animation:spoken-letter .85s cubic-bezier(.16,.72,.28,1) both;z-index:3}
+@keyframes spoken-letter{0%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.35) rotate(-18deg);color:#ffe3a0;text-shadow:0 0 18px #ffc45b}30%{opacity:1;color:#ffda83;text-shadow:0 0 14px #ffc45b}100%{opacity:1;transform:none;color:inherit;text-shadow:none}}
+.message{min-width:0}.speech{font-size:clamp(21px,2.6vw,34px);letter-spacing:.015em;line-height:1.65}.portrait img{filter:sepia(.3) drop-shadow(0 0 28px #c79b5540)}
+@media(max-width:720px){.letter.shown{animation:mobile-letter .35s both}@keyframes mobile-letter{from{opacity:0;transform:translateY(-9px)}to{opacity:1;transform:none}}}
+/* Тірі портрет — made in rakhatali */
+.portrait-frame{position:relative;width:min(100%, 48vh);margin:auto;isolation:isolate;overflow:visible}
+.portrait-frame img{width:100%;height:auto;max-height:none;object-fit:initial;filter:sepia(.25) contrast(1.08);mask-image:linear-gradient(#000 76%,transparent 99%);border-radius:48% 48% 5% 5% / 12% 12% 5% 5%;}
+.portrait-frame::before{content:'';position:absolute;inset:-10%;background:radial-gradient(ellipse,#d5a45d35,transparent 68%);z-index:-1}
+.mouth-origin{position:absolute;left:62%;top:55%;width:1px;height:1px;pointer-events:none}
+.speaking .mouth-origin::after{content:'';position:absolute;width:60px;height:40px;transform:translate(-20%,-50%);background:radial-gradient(ellipse,#f4c87522,transparent 70%);animation:voice-glow 1.8s infinite alternate}
+@keyframes voice-glow{from{opacity:.15}to{opacity:1}}
+.scene.visible .portrait-frame{animation:portrait-arrive 2s ease-out both}
+@keyframes portrait-arrive{from{filter:brightness(.35);opacity:0}to{filter:brightness(1);opacity:1}}
+.letter.shown.fly{animation:spoken-letter 1.15s cubic-bezier(.17,.65,.22,1) both}
+@keyframes spoken-letter{0%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.3) rotate(-20deg);color:#ffdf8c}20%{opacity:1;transform:translate(calc(var(--dx)*.8),calc(var(--dy)*.8 - 24px)) scale(1.2) rotate(8deg);color:#ffdf8c;text-shadow:0 0 18px #ffc45b}100%{opacity:1;transform:none;color:inherit;text-shadow:none}}
+@media(max-width:720px){.portrait-frame{width:min(76vw,32vh)}.letter.shown.fly{animation:spoken-letter 1s ease-out both}}
+/* Mobile reading layout — made in rakhatali */
+.portrait,.scene.visible .portrait-frame{opacity:1;transform:none;animation:none;transition:none}
+.portrait-frame img{mask-image:none;border-radius:12px;filter:none;max-height:65vh;object-fit:contain}
+.speech{min-height:0;line-height:1.65;overflow-wrap:break-word;margin-bottom:24px}
+.controls button,.controls a{min-height:48px;touch-action:manipulation}
+@media(max-width:720px){header{gap:12px;padding:12px 5%;font-size:13px}.hero{min-height:82svh;padding:8% 6% 100px}.walk{width:155px}.hero h1{font-size:clamp(48px,13vw,75px)}main>.scene{padding:28px 5%;gap:24px}.portrait-frame{width:min(72vw,260px)}.portrait-frame img{max-height:none}.message h2{font-size:32px;margin:10px 0 18px}.speech{font-size:20px;line-height:1.65}.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px}.controls button{padding:12px 8px;font-size:16px}.controls .back{grid-column:1/-1;text-align:center}footer{padding:22px}}
+
+/* Жанды портрет — made in rakhatali */
+.portrait-frame{overflow:hidden;border-radius:12px;box-shadow:0 0 0 1px #b99a6255;}
+.portrait-frame img{transform-origin:50% 42%;transition:transform 1.2s ease;}
+.scene.speaking .portrait-frame img{animation:living-portrait 7s ease-in-out infinite;}
+@keyframes living-portrait{0%,100%{transform:scale(1.025) translateY(0)}50%{transform:scale(1.055) translateY(-1%)}}
+.voice-indicator{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:4px;height:34px;padding:0 13px;border-radius:30px;background:#10151ce6;opacity:0;transition:opacity .4s;pointer-events:none}
+.speaking .voice-indicator{opacity:1}.voice-indicator i{width:3px;height:16px;background:#e5bc75;border-radius:4px;transform:scaleY(.3);animation:voice-bar .85s ease-in-out infinite alternate;animation-play-state:paused}.speaking .voice-indicator i{animation-play-state:running}.voice-indicator i:nth-child(2){animation-delay:-.3s}.voice-indicator i:nth-child(3){animation-delay:-.6s}.voice-indicator i:nth-child(4){animation-delay:-.15s}.voice-indicator i:nth-child(5){animation-delay:-.45s}@keyframes voice-bar{to{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){.scene.speaking .portrait-frame img,.voice-indicator i{animation:none}}
+/* Бейнепортрет — made in rakhatali */
+.portrait-frame{width:min(100%,340px);aspect-ratio:9/16;overflow:hidden;background:#17191d;border:1px solid #c8a56a;box-shadow:0 18px 65px #0007;isolation:isolate}
+.portrait-frame img,.portrait-frame video{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain;border-radius:0;filter:none;mask-image:none;transform:none!important;animation:none!important}
+.portrait-frame video{opacity:0;transition:opacity .65s ease;pointer-events:none}
+.scene.speaking video{opacity:1}.scene.speaking .portrait-frame{box-shadow:0 0 45px #d4ad6538,0 18px 65px #0007}.voice-indicator{z-index:2;bottom:16px;left:18px;transform:none}.timeline{display:flex;align-items:center;gap:12px;margin:12px 0 18px;color:#d9bd88;font-size:13px}.timeline progress{flex:1;min-width:0;height:6px;accent-color:#d6ad67}.timeline span{white-space:nowrap;font-variant-numeric:tabular-nums}.scene.visible .message{animation:message-in .8s ease both}@keyframes message-in{from{opacity:.3;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:720px){.portrait-frame{width:min(80vw,290px);max-height:none}.scene{scroll-margin-top:55px}.message{width:100%}.controls button{min-height:48px}.speech{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.portrait-frame video{transition:none}.scene.visible .message{animation:none}}
